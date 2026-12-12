@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#f2f7f7">
   <title>Z-Mixer 音频下载</title>
   <link rel="stylesheet" href="./style.css">
+  <script src="./audio-preview.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -46,14 +47,178 @@
 
     <section class="library" aria-labelledby="library-title">
       <h2 id="library-title">音频库</h2>
-      <div class="empty-state">
-        <span class="download-icon" aria-hidden="true">
-          <i class="download-arrow"></i>
-          <i class="download-tray"></i>
-        </span>
-        <p>暂无可下载的音频</p>
-        <p class="construction-notice">网站建设中，<span lang="en">coming soon</span></p>
-      </div>
+      <p class="library-note">共 21 段音效。下载后，放进 Z-Mixer 的 <code>audio</code> 文件夹，或在软件里点「添加音频」。</p>
+      <ul class="sound-list">
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>Windows XP 关机</h3>
+            <span>WAV · 3.2 秒</span>
+          </div>
+          <audio aria-label="试听：Windows XP 关机" controls preload="none" src="./audio/Windows%20XP%20Shutdown.wav"></audio>
+          <a class="download-link" href="./audio/Windows%20XP%20Shutdown.wav" download="Windows XP Shutdown.wav" aria-label="下载：Windows XP 关机">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>Windows XP 开机</h3>
+            <span>WAV · 4.8 秒</span>
+          </div>
+          <audio aria-label="试听：Windows XP 开机" controls preload="none" src="./audio/Windows%20XP%20Startup.wav"></audio>
+          <a class="download-link" href="./audio/Windows%20XP%20Startup.wav" download="Windows XP Startup.wav" aria-label="下载：Windows XP 开机">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>乌萨奇·乌拉</h3>
+            <span>MP3 · 0.8 秒</span>
+          </div>
+          <audio aria-label="试听：乌萨奇·乌拉" controls preload="none" src="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E4%B9%8C%E6%8B%89.mp3"></audio>
+          <a class="download-link" href="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E4%B9%8C%E6%8B%89.mp3" download="乌萨奇·乌拉.mp3" aria-label="下载：乌萨奇·乌拉">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>乌萨奇·呀哈</h3>
+            <span>MP3 · 3.3 秒</span>
+          </div>
+          <audio aria-label="试听：乌萨奇·呀哈" controls preload="none" src="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E5%91%80%E5%93%88.mp3"></audio>
+          <a class="download-link" href="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E5%91%80%E5%93%88.mp3" download="乌萨奇·呀哈.mp3" aria-label="下载：乌萨奇·呀哈">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>吉伊·不要</h3>
+            <span>MP3 · 2.4 秒</span>
+          </div>
+          <audio aria-label="试听：吉伊·不要" controls preload="none" src="./audio/%E5%90%89%E4%BC%8A%C2%B7%E4%B8%8D%E8%A6%81.mp3"></audio>
+          <a class="download-link" href="./audio/%E5%90%89%E4%BC%8A%C2%B7%E4%B8%8D%E8%A6%81.mp3" download="吉伊·不要.mp3" aria-label="下载：吉伊·不要">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>小八·喂</h3>
+            <span>MP3 · 1.9 秒</span>
+          </div>
+          <audio aria-label="试听：小八·喂" controls preload="none" src="./audio/%E5%B0%8F%E5%85%AB%C2%B7%E5%96%82.mp3"></audio>
+          <a class="download-link" href="./audio/%E5%B0%8F%E5%85%AB%C2%B7%E5%96%82.mp3" download="小八·喂.mp3" aria-label="下载：小八·喂">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>飞鼠·怪叫</h3>
+            <span>MP3 · 3.6 秒</span>
+          </div>
+          <audio aria-label="试听：飞鼠·怪叫" controls preload="none" src="./audio/%E9%A3%9E%E9%BC%A0%C2%B7%E6%80%AA%E5%8F%AB.mp3"></audio>
+          <a class="download-link" href="./audio/%E9%A3%9E%E9%BC%A0%C2%B7%E6%80%AA%E5%8F%AB.mp3" download="飞鼠·怪叫.mp3" aria-label="下载：飞鼠·怪叫">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>啊啊啊！</h3>
+            <span>MP3 · 1.6 秒</span>
+          </div>
+          <audio aria-label="试听：啊啊啊！" controls preload="none" src="./audio/aaaaaaah.mp3"></audio>
+          <a class="download-link" href="./audio/aaaaaaah.mp3" download="aaaaaaah.mp3" aria-label="下载：啊啊啊！">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>Apple Pay</h3>
+            <span>MP3 · 1.4 秒</span>
+          </div>
+          <audio aria-label="试听：Apple Pay" controls preload="none" src="./audio/applepay.mp3"></audio>
+          <a class="download-link" href="./audio/applepay.mp3" download="applepay.mp3" aria-label="下载：Apple Pay">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>宝宝笑声</h3>
+            <span>MP3 · 6.6 秒</span>
+          </div>
+          <audio aria-label="试听：宝宝笑声" controls preload="none" src="./audio/baby-laughing-meme.mp3"></audio>
+          <a class="download-link" href="./audio/baby-laughing-meme.mp3" download="baby-laughing-meme.mp3" aria-label="下载：宝宝笑声">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>boss in this gym</h3>
+            <span>MP3 · 1.7 秒</span>
+          </div>
+          <audio aria-label="试听：boss in this gym" controls preload="none" src="./audio/boss-in-this-gym.mp3"></audio>
+          <a class="download-link" href="./audio/boss-in-this-gym.mp3" download="boss-in-this-gym.mp3" aria-label="下载：boss in this gym">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>come on</h3>
+            <span>MP3 · 5.5 秒</span>
+          </div>
+          <audio aria-label="试听：come on" controls preload="none" src="./audio/come-on.mp3"></audio>
+          <a class="download-link" href="./audio/come-on.mp3" download="come-on.mp3" aria-label="下载：come on">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>deep dark fantasies</h3>
+            <span>MP3 · 2.5 秒</span>
+          </div>
+          <audio aria-label="试听：deep dark fantasies" controls preload="none" src="./audio/deep-dark-fantasies.mp3"></audio>
+          <a class="download-link" href="./audio/deep-dark-fantasies.mp3" download="deep-dark-fantasies.mp3" aria-label="下载：deep dark fantasies">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>iiyokoiyo</h3>
+            <span>MP3 · 2.5 秒</span>
+          </div>
+          <audio aria-label="试听：iiyokoiyo" controls preload="none" src="./audio/iiyokoiyo.mp3"></audio>
+          <a class="download-link" href="./audio/iiyokoiyo.mp3" download="iiyokoiyo.mp3" aria-label="下载：iiyokoiyo">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>小朋友欢呼</h3>
+            <span>MP3 · 8.2 秒</span>
+          </div>
+          <audio aria-label="试听：小朋友欢呼" controls preload="none" src="./audio/kids-saying-yay-sound-effect_3.mp3"></audio>
+          <a class="download-link" href="./audio/kids-saying-yay-sound-effect_3.mp3" download="kids-saying-yay-sound-effect_3.mp3" aria-label="下载：小朋友欢呼">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>like embarrassing me</h3>
+            <span>MP3 · 2.0 秒</span>
+          </div>
+          <audio aria-label="试听：like embarrassing me" controls preload="none" src="./audio/like-embarrassing-me.mp3"></audio>
+          <a class="download-link" href="./audio/like-embarrassing-me.mp3" download="like-embarrassing-me.mp3" aria-label="下载：like embarrassing me">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>oh ho ho ganging up</h3>
+            <span>MP3 · 1.6 秒</span>
+          </div>
+          <audio aria-label="试听：oh ho ho ganging up" controls preload="none" src="./audio/oh-ho-ho-ganging-up.mp3"></audio>
+          <a class="download-link" href="./audio/oh-ho-ho-ganging-up.mp3" download="oh-ho-ho-ganging-up.mp3" aria-label="下载：oh ho ho ganging up">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>野獣「あああああ」</h3>
+            <span>MP3 · 1.2 秒</span>
+          </div>
+          <audio aria-label="试听：野獣「あああああ」" controls preload="none" src="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%80%8D.mp3"></audio>
+          <a class="download-link" href="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%80%8D.mp3" download="野獣「あああああ」.mp3" aria-label="下载：野獣「あああああ」">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>野獣「やりますねえ」</h3>
+            <span>MP3 · 1.1 秒</span>
+          </div>
+          <audio aria-label="试听：野獣「やりますねえ」" controls preload="none" src="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%81%AD%E3%81%88%E3%80%8D.mp3"></audio>
+          <a class="download-link" href="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%81%AD%E3%81%88%E3%80%8D.mp3" download="野獣「やりますねえ」.mp3" aria-label="下载：野獣「やりますねえ」">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>野獣「オォン！アォン！」</h3>
+            <span>MP3 · 2.0 秒</span>
+          </div>
+          <audio aria-label="试听：野獣「オォン！アォン！」" controls preload="none" src="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%AA%E3%82%A9%E3%83%B3%EF%BC%81%E3%82%A2%E3%82%A9%E3%83%B3%EF%BC%81%E3%80%8D.mp3"></audio>
+          <a class="download-link" href="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%AA%E3%82%A9%E3%83%B3%EF%BC%81%E3%82%A2%E3%82%A9%E3%83%B3%EF%BC%81%E3%80%8D.mp3" download="野獣「オォン！アォン！」.mp3" aria-label="下载：野獣「オォン！アォン！」">下载</a>
+        </li>
+        <li class="sound-card">
+          <div class="sound-info">
+            <h3>（えっと）24歳です</h3>
+            <span>MP3 · 1.6 秒</span>
+          </div>
+          <audio aria-label="试听：（えっと）24歳です" controls preload="none" src="./audio/%EF%BC%88%E3%81%88%E3%81%A3%E3%81%A8%EF%BC%8924%E6%AD%B3%E3%81%A7%E3%81%99.mp3"></audio>
+          <a class="download-link" href="./audio/%EF%BC%88%E3%81%88%E3%81%A3%E3%81%A8%EF%BC%8924%E6%AD%B3%E3%81%A7%E3%81%99.mp3" download="（えっと）24歳です.mp3" aria-label="下载：（えっと）24歳です">下载</a>
+        </li>
+      </ul>
+      <p class="library-note source-note">音频来自 <a href="https://github.com/ZRY233/Z-Mixer#下载和使用">Z-Mixer 仓库的预设</a>，下载保留原始文件名。</p>
     </section>
   </main>
 </body>
