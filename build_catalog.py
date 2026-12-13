@@ -11,17 +11,38 @@ import soundfile as sf
 
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / 'public'
-CATEGORIES = {'system': '系统提示音', 'chiikawa': '吉伊卡哇', 'voice': '人声与梗'}
+CATEGORIES = {
+    'system': '系统提示音',
+    'chiikawa': '吉伊卡哇',
+    'gachi': '哲学',
+    'brother': '兄贵',
+    'wrestling': '摔跤',
+    'homo': 'HOMO',
+    'meme': 'Meme',
+}
+CATEGORY_KEYWORDS = {
+    'gachi': 'Gachimuchi 哲♂学',
+    'brother': '兄貴 Aniki',
+    'homo': '真夏の夜の淫夢 淫梦 INM',
+    'meme': '表情包 网络梗 迷因',
+}
 
 
-def sound_card(entry, category, wave):
+def sound_card(entry, categories, keywords, wave):
     name = escape(entry['name'])
     filename = escape(entry['file'])
     url = './audio/' + quote(entry['file'])
     fmt = Path(filename).suffix[1:].upper()
     size = entry['size']
     label = f'{size / 1024:.1f} KB' if size < 1024 ** 2 else f'{size / 1024 ** 2:.1f} MB'
-    return f'''        <li class="sound-card" data-category="{category}" data-wave="{wave}">
+    badges = ' '.join(
+        f'<span class="category" data-category="{key}">{escape(CATEGORIES[key])}</span>'
+        for key in categories
+    )
+    aliases = [keywords] + [CATEGORY_KEYWORDS.get(key) for key in categories]
+    aliases = ' '.join(filter(None, aliases))
+    search = f' data-keywords="{escape(aliases)}"' if aliases else ''
+    return f'''        <li class="sound-card"{search} data-wave="{wave}">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>{name}</h3>
@@ -30,7 +51,7 @@ def sound_card(entry, category, wave):
           </div>
           <audio aria-label="试听：{name}" controls preload="none" src="{url}"></audio>
           <div class="sound-footer">
-            <span class="category">{entry['category']}</span>
+            <div class="categories">{badges}</div>
             <a class="download-link" href="{url}" download="{filename}" aria-label="下载：{name}">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
@@ -41,11 +62,17 @@ def sound_card(entry, category, wave):
 def build():
     cards, sounds = [], []
     seen = set()
+    used = set()
     for sound in json.loads((ROOT / 'sounds.json').read_text(encoding='utf-8')):
         filename = sound['file']
         if Path(filename).name != filename or filename.casefold() in seen:
             raise ValueError(f'Invalid or duplicate filename: {filename}')
         seen.add(filename.casefold())
+        categories = [sound['category'], *sound.get('tags', [])]
+        keys = set(categories)
+        if len(keys) != len(categories) or keys.difference(CATEGORIES):
+            raise ValueError(f'Unknown or duplicate category for {filename}: {categories}')
+        used.update(keys)
         path = PUBLIC / 'audio' / filename
         samples, rate = sf.read(path, dtype='float32', always_2d=True)
         if not len(samples):
@@ -59,10 +86,17 @@ def build():
             'sha256': hashlib.sha256(path.read_bytes()).hexdigest(),
         }
         sounds.append(entry)
-        cards.append(sound_card(entry, sound['category'], wave))
+        cards.append(sound_card(entry, categories, sound.get('keywords', ''), wave))
 
+    filters = [
+        f'          <button type="button" data-filter="{key}" aria-pressed="false">{escape(label)}</button>'
+        for key, label in CATEGORIES.items() if key in used
+    ]
     page = PUBLIC / 'index.html'
     html = page.read_text(encoding='utf-8')
+    start = html.index('\n', html.index('data-filter="all"'))
+    end = html.index('        </div>', start)
+    html = html[:start] + '\n' + '\n'.join(filters) + '\n' + html[end:]
     start = html.index('\n', html.index('<ul class="sound-list" id="sound-list">'))
     end = html.index('      </ul>', start)
     page.write_text(html[:start] + '\n' + '\n'.join(cards) + '\n' + html[end:], encoding='utf-8')

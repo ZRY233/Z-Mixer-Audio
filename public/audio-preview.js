@@ -19,8 +19,11 @@ const sounds = [...document.querySelectorAll('.sound-card')].map(card => {
   const title = card.querySelector('h3').textContent;
   const preview = card.querySelector('audio');
   const filename = card.querySelector('.download-link').download;
-  const kind = card.querySelector('.category').textContent;
-  const searchText = normalizeSearch(`${title} ${filename} ${kind}`);
+  const badges = [...card.querySelectorAll('[data-category]')];
+  const categories = badges.map(badge => badge.dataset.category);
+  const searchText = normalizeSearch([
+    title, filename, ...categories, ...badges.map(badge => badge.textContent), card.dataset.keywords
+  ].join(' '));
   const playButton = playTemplate.content.firstElementChild.cloneNode(true);
   const wave = waveTemplate.content.firstElementChild.cloneNode(true);
   const bars = wave.querySelector('.wave-bars');
@@ -109,15 +112,15 @@ const sounds = [...document.querySelectorAll('.sound-card')].map(card => {
   preview.before(wave);
   preview.controls = false;
   preview.hidden = true;
-  return { card, preview, searchText };
+  return { card, preview, categories, searchText };
 });
 
 function updateResults() {
   const terms = normalizeSearch(search.value.trim()).split(/\s+/).filter(Boolean);
   let visible = 0;
 
-  for (const { card, preview, searchText } of sounds) {
-    const matchesCategory = category === 'all' || card.dataset.category === category;
+  for (const { card, preview, categories, searchText } of sounds) {
+    const matchesCategory = category === 'all' || categories.includes(category);
     const matchesSearch = terms.every(term => searchText.includes(term));
     card.hidden = !matchesCategory || !matchesSearch;
 

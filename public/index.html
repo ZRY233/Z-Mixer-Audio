@@ -67,7 +67,7 @@
         <h2 id="library-title">浏览音效</h2>
         <div class="search" hidden>
           <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
-          <input id="sound-search" type="search" aria-label="搜索音效" placeholder="搜索音效或文件名" autocomplete="off" aria-controls="sound-list">
+          <input id="sound-search" type="search" aria-label="搜索音效" placeholder="搜索音效、文件名或分类" autocomplete="off" aria-controls="sound-list">
         </div>
       </div>
 
@@ -76,7 +76,11 @@
           <button type="button" data-filter="all" aria-pressed="true">全部</button>
           <button type="button" data-filter="system" aria-pressed="false">系统提示音</button>
           <button type="button" data-filter="chiikawa" aria-pressed="false">吉伊卡哇</button>
-          <button type="button" data-filter="voice" aria-pressed="false">人声与梗</button>
+          <button type="button" data-filter="gachi" aria-pressed="false">哲学</button>
+          <button type="button" data-filter="brother" aria-pressed="false">兄贵</button>
+          <button type="button" data-filter="wrestling" aria-pressed="false">摔跤</button>
+          <button type="button" data-filter="homo" aria-pressed="false">HOMO</button>
+          <button type="button" data-filter="meme" aria-pressed="false">Meme</button>
         </div>
         <label class="volume" hidden>
           <svg class="icon" aria-hidden="true"><use href="#icon-volume"></use></svg>
@@ -88,7 +92,7 @@
       <p class="playback-error" role="alert" hidden>无法播放这段音效。可以重试，或下载后在本机试听。</p>
 
       <ul class="sound-list" id="sound-list">
-        <li class="sound-card" data-category="system" data-wave="16 14 18 18 19 23 21 21 24 23 23 22 20 16 14 14 13 12 11 10 9 8 7 7 6 7 6 6 5 5 5 4">
+        <li class="sound-card" data-wave="16 14 18 18 19 23 21 21 24 23 23 22 20 16 14 14 13 12 11 10 9 8 7 7 6 7 6 6 5 5 5 4">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>Windows XP 关机</h3>
@@ -97,13 +101,13 @@
           </div>
           <audio aria-label="试听：Windows XP 关机" controls preload="none" src="./audio/Windows%20XP%20Shutdown.wav"></audio>
           <div class="sound-footer">
-            <span class="category">系统提示音</span>
+            <div class="categories"><span class="category" data-category="system">系统提示音</span></div>
             <a class="download-link" href="./audio/Windows%20XP%20Shutdown.wav" download="Windows XP Shutdown.wav" aria-label="下载：Windows XP 关机">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="system" data-wave="12 12 15 16 19 20 21 23 24 24 24 23 21 21 22 22 21 18 16 15 12 11 9 7 6 6 5 5 5 4 4 4">
+        <li class="sound-card" data-wave="12 12 15 16 19 20 21 23 24 24 24 23 21 21 22 22 21 18 16 15 12 11 9 7 6 6 5 5 5 4 4 4">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>Windows XP 开机</h3>
@@ -112,13 +116,13 @@
           </div>
           <audio aria-label="试听：Windows XP 开机" controls preload="none" src="./audio/Windows%20XP%20Startup.wav"></audio>
           <div class="sound-footer">
-            <span class="category">系统提示音</span>
+            <div class="categories"><span class="category" data-category="system">系统提示音</span></div>
             <a class="download-link" href="./audio/Windows%20XP%20Startup.wav" download="Windows XP Startup.wav" aria-label="下载：Windows XP 开机">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="chiikawa" data-wave="3 3 4 7 6 7 6 11 19 23 23 24 24 21 19 23 24 24 24 23 8 7 6 6 6 5 6 6 5 5 5 3">
+        <li class="sound-card" data-wave="3 3 4 7 6 7 6 11 19 23 23 24 24 21 19 23 24 24 24 23 8 7 6 6 6 5 6 6 5 5 5 3">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>乌萨奇·乌拉</h3>
@@ -127,13 +131,13 @@
           </div>
           <audio aria-label="试听：乌萨奇·乌拉" controls preload="none" src="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E4%B9%8C%E6%8B%89.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">吉伊卡哇</span>
+            <div class="categories"><span class="category" data-category="chiikawa">吉伊卡哇</span></div>
             <a class="download-link" href="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E4%B9%8C%E6%8B%89.mp3" download="乌萨奇·乌拉.mp3" aria-label="下载：乌萨奇·乌拉">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="chiikawa" data-wave="17 17 16 15 12 19 21 24 20 20 19 18 17 17 18 20 16 17 18 17 16 18 17 17 16 17 17 18 18 18 19 18">
+        <li class="sound-card" data-wave="17 17 16 15 12 19 21 24 20 20 19 18 17 17 18 20 16 17 18 17 16 18 17 17 16 17 17 18 18 18 19 18">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>乌萨奇·呀哈</h3>
@@ -142,13 +146,13 @@
           </div>
           <audio aria-label="试听：乌萨奇·呀哈" controls preload="none" src="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E5%91%80%E5%93%88.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">吉伊卡哇</span>
+            <div class="categories"><span class="category" data-category="chiikawa">吉伊卡哇</span></div>
             <a class="download-link" href="./audio/%E4%B9%8C%E8%90%A8%E5%A5%87%C2%B7%E5%91%80%E5%93%88.mp3" download="乌萨奇·呀哈.mp3" aria-label="下载：乌萨奇·呀哈">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="chiikawa" data-wave="13 24 21 19 20 20 21 20 19 19 19 19 20 20 20 19 21 19 20 18 22 19 20 21 20 19 19 21 16 16 15 14">
+        <li class="sound-card" data-wave="13 24 21 19 20 20 21 20 19 19 19 19 20 20 20 19 21 19 20 18 22 19 20 21 20 19 19 21 16 16 15 14">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>吉伊·不要</h3>
@@ -157,13 +161,13 @@
           </div>
           <audio aria-label="试听：吉伊·不要" controls preload="none" src="./audio/%E5%90%89%E4%BC%8A%C2%B7%E4%B8%8D%E8%A6%81.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">吉伊卡哇</span>
+            <div class="categories"><span class="category" data-category="chiikawa">吉伊卡哇</span></div>
             <a class="download-link" href="./audio/%E5%90%89%E4%BC%8A%C2%B7%E4%B8%8D%E8%A6%81.mp3" download="吉伊·不要.mp3" aria-label="下载：吉伊·不要">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="chiikawa" data-wave="3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 7 24 19 18 18 17 14 8 3 3 3 3 3 3">
+        <li class="sound-card" data-wave="3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 7 24 19 18 18 17 14 8 3 3 3 3 3 3">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>小八·喂</h3>
@@ -172,13 +176,13 @@
           </div>
           <audio aria-label="试听：小八·喂" controls preload="none" src="./audio/%E5%B0%8F%E5%85%AB%C2%B7%E5%96%82.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">吉伊卡哇</span>
+            <div class="categories"><span class="category" data-category="chiikawa">吉伊卡哇</span></div>
             <a class="download-link" href="./audio/%E5%B0%8F%E5%85%AB%C2%B7%E5%96%82.mp3" download="小八·喂.mp3" aria-label="下载：小八·喂">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="chiikawa" data-wave="9 8 11 24 20 17 12 12 18 19 16 14 19 20 17 17 11 14 16 19 18 12 15 17 20 17 15 17 18 20 19 18">
+        <li class="sound-card" data-wave="9 8 11 24 20 17 12 12 18 19 16 14 19 20 17 17 11 14 16 19 18 12 15 17 20 17 15 17 18 20 19 18">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>飞鼠·怪叫</h3>
@@ -187,13 +191,13 @@
           </div>
           <audio aria-label="试听：飞鼠·怪叫" controls preload="none" src="./audio/%E9%A3%9E%E9%BC%A0%C2%B7%E6%80%AA%E5%8F%AB.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">吉伊卡哇</span>
+            <div class="categories"><span class="category" data-category="chiikawa">吉伊卡哇</span></div>
             <a class="download-link" href="./audio/%E9%A3%9E%E9%BC%A0%C2%B7%E6%80%AA%E5%8F%AB.mp3" download="飞鼠·怪叫.mp3" aria-label="下载：飞鼠·怪叫">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="9 20 24 20 20 20 20 21 19 19 18 19 20 19 20 19 20 19 18 19 18 18 18 17 16 16 14 13 13 10 9 8">
+        <li class="sound-card" data-keywords="怒吼 喊叫 兄貴 Aniki Gachimuchi 哲♂学 表情包 网络梗 迷因" data-wave="9 20 24 20 20 20 20 21 19 19 18 19 20 19 20 19 20 19 18 19 18 18 18 17 16 16 14 13 13 10 9 8">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>啊啊啊！</h3>
@@ -202,13 +206,13 @@
           </div>
           <audio aria-label="试听：啊啊啊！" controls preload="none" src="./audio/aaaaaaah.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="brother">兄贵</span> <span class="category" data-category="gachi">哲学</span> <span class="category" data-category="meme">Meme</span></div>
             <a class="download-link" href="./audio/aaaaaaah.mp3" download="aaaaaaah.mp3" aria-label="下载：啊啊啊！">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="system" data-wave="3 15 8 24 15 13 12 11 11 10 9 9 8 7 6 6 5 5 5 4 4 4 4 4 4 3 3 3 3 3 3 3">
+        <li class="sound-card" data-wave="3 15 8 24 15 13 12 11 11 10 9 9 8 7 6 6 5 5 5 4 4 4 4 4 4 3 3 3 3 3 3 3">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>Apple Pay</h3>
@@ -217,13 +221,13 @@
           </div>
           <audio aria-label="试听：Apple Pay" controls preload="none" src="./audio/applepay.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">系统提示音</span>
+            <div class="categories"><span class="category" data-category="system">系统提示音</span></div>
             <a class="download-link" href="./audio/applepay.mp3" download="applepay.mp3" aria-label="下载：Apple Pay">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="6 10 23 23 23 23 21 12 16 14 10 7 12 11 23 24 24 23 23 23 23 23 23 23 22 13 23 23 8 23 13 6">
+        <li class="sound-card" data-keywords="婴儿 大笑 表情包 网络梗 迷因" data-wave="6 10 23 23 23 23 21 12 16 14 10 7 12 11 23 24 24 23 23 23 23 23 23 23 22 13 23 23 8 23 13 6">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>宝宝笑声</h3>
@@ -232,13 +236,13 @@
           </div>
           <audio aria-label="试听：宝宝笑声" controls preload="none" src="./audio/baby-laughing-meme.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="meme">Meme</span></div>
             <a class="download-link" href="./audio/baby-laughing-meme.mp3" download="baby-laughing-meme.mp3" aria-label="下载：宝宝笑声">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="11 12 16 19 24 23 21 18 18 15 16 16 14 21 22 23 20 21 19 17 17 15 17 18 18 15 18 18 16 14 12 12">
+        <li class="sound-card" data-keywords="健身房 更衣室 Gachimuchi 哲♂学 兄貴 Aniki" data-wave="11 12 16 19 24 23 21 18 18 15 16 16 14 21 22 23 20 21 19 17 17 15 17 18 18 15 18 18 16 14 12 12">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>boss in this gym</h3>
@@ -247,13 +251,13 @@
           </div>
           <audio aria-label="试听：boss in this gym" controls preload="none" src="./audio/boss-in-this-gym.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="wrestling">摔跤</span> <span class="category" data-category="gachi">哲学</span> <span class="category" data-category="brother">兄贵</span></div>
             <a class="download-link" href="./audio/boss-in-this-gym.mp3" download="boss-in-this-gym.mp3" aria-label="下载：boss in this gym">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="21 15 10 13 24 17 13 11 9 8 23 23 17 13 11 23 22 17 14 12 9 8 14 21 18 12 9 13 17 20 13 8">
+        <li class="sound-card" data-keywords="let&#x27;s go 更衣室 拍打 Gachimuchi 哲♂学 兄貴 Aniki" data-wave="21 15 10 13 24 17 13 11 9 8 23 23 17 13 11 23 22 17 14 12 9 8 14 21 18 12 9 13 17 20 13 8">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>come on</h3>
@@ -262,13 +266,13 @@
           </div>
           <audio aria-label="试听：come on" controls preload="none" src="./audio/come-on.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="wrestling">摔跤</span> <span class="category" data-category="gachi">哲学</span> <span class="category" data-category="brother">兄贵</span></div>
             <a class="download-link" href="./audio/come-on.mp3" download="come-on.mp3" aria-label="下载：come on">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="19 19 13 6 6 6 8 24 23 19 14 7 7 7 19 19 17 9 11 13 14 10 9 7 7 9 9 9 7 6 6 6">
+        <li class="sound-card" data-keywords="VAN 暗黑幻想 deep dark fantasy Gachimuchi 哲♂学" data-wave="19 19 13 6 6 6 8 24 23 19 14 7 7 7 19 19 17 9 11 13 14 10 9 7 7 9 9 9 7 6 6 6">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>deep dark fantasies</h3>
@@ -277,13 +281,13 @@
           </div>
           <audio aria-label="试听：deep dark fantasies" controls preload="none" src="./audio/deep-dark-fantasies.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="gachi">哲学</span></div>
             <a class="download-link" href="./audio/deep-dark-fantasies.mp3" download="deep-dark-fantasies.mp3" aria-label="下载：deep dark fantasies">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="3 3 15 21 21 23 19 13 10 15 23 23 24 21 16 12 20 20 17 11 8 8 10 20 21 23 23 21 23 22 21 24">
+        <li class="sound-card" data-keywords="野兽先辈 野獣先輩 いいよ 来いよ 114514 真夏の夜の淫夢 淫梦 INM" data-wave="3 3 15 21 21 23 19 13 10 15 23 23 24 21 16 12 20 20 17 11 8 8 10 20 21 23 23 21 23 22 21 24">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>iiyokoiyo</h3>
@@ -292,13 +296,13 @@
           </div>
           <audio aria-label="试听：iiyokoiyo" controls preload="none" src="./audio/iiyokoiyo.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="homo">HOMO</span></div>
             <a class="download-link" href="./audio/iiyokoiyo.mp3" download="iiyokoiyo.mp3" aria-label="下载：iiyokoiyo">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="15 21 23 24 24 24 23 22 20 19 20 19 16 16 13 9 6 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3">
+        <li class="sound-card" data-keywords="孩子 儿童 耶 表情包 网络梗 迷因" data-wave="15 21 23 24 24 24 23 22 20 19 20 19 16 16 13 9 6 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>小朋友欢呼</h3>
@@ -307,13 +311,13 @@
           </div>
           <audio aria-label="试听：小朋友欢呼" controls preload="none" src="./audio/kids-saying-yay-sound-effect_3.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="meme">Meme</span></div>
             <a class="download-link" href="./audio/kids-saying-yay-sound-effect_3.mp3" download="kids-saying-yay-sound-effect_3.mp3" aria-label="下载：小朋友欢呼">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="20 24 21 19 19 17 17 13 13 12 12 20 23 19 17 16 15 19 19 17 17 16 16 14 17 18 17 16 18 17 17 16">
+        <li class="sound-card" data-keywords="兄貴 Aniki Gachimuchi 哲♂学" data-wave="20 24 21 19 19 17 17 13 13 12 12 20 23 19 17 16 15 19 19 17 17 16 16 14 17 18 17 16 18 17 17 16">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>like embarrassing me</h3>
@@ -322,13 +326,13 @@
           </div>
           <audio aria-label="试听：like embarrassing me" controls preload="none" src="./audio/like-embarrassing-me.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="brother">兄贵</span> <span class="category" data-category="gachi">哲学</span> <span class="category" data-category="wrestling">摔跤</span></div>
             <a class="download-link" href="./audio/like-embarrassing-me.mp3" download="like-embarrassing-me.mp3" aria-label="下载：like embarrassing me">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="22 24 23 22 21 22 22 22 21 18 23 23 22 22 12 23 23 22 21 17 12 22 22 22 22 16 22 17 23 22 20 9">
+        <li class="sound-card" data-keywords="笑声 兄貴 Aniki Gachimuchi 哲♂学" data-wave="22 24 23 22 21 22 22 22 21 18 23 23 22 22 12 23 23 22 21 17 12 22 22 22 22 16 22 17 23 22 20 9">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>oh ho ho ganging up</h3>
@@ -337,13 +341,13 @@
           </div>
           <audio aria-label="试听：oh ho ho ganging up" controls preload="none" src="./audio/oh-ho-ho-ganging-up.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="brother">兄贵</span> <span class="category" data-category="gachi">哲学</span></div>
             <a class="download-link" href="./audio/oh-ho-ho-ganging-up.mp3" download="oh-ho-ho-ganging-up.mp3" aria-label="下载：oh ho ho ganging up">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="8 9 11 15 16 18 24 22 24 24 21 22 23 22 22 21 19 18 19 16 17 14 11 10 8 8 7 7 6 6 6 5">
+        <li class="sound-card" data-keywords="野兽先辈 野獣先輩 喊叫 真夏の夜の淫夢 淫梦 INM" data-wave="8 9 11 15 16 18 24 22 24 24 21 22 23 22 22 21 19 18 19 16 17 14 11 10 8 8 7 7 6 6 6 5">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>野獣「あああああ」</h3>
@@ -352,13 +356,13 @@
           </div>
           <audio aria-label="试听：野獣「あああああ」" controls preload="none" src="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%80%8D.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="homo">HOMO</span></div>
             <a class="download-link" href="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%81%82%E3%80%8D.mp3" download="野獣「あああああ」.mp3" aria-label="下载：野獣「あああああ」">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="7 17 19 24 24 23 20 17 21 23 23 24 24 17 15 13 16 14 19 21 22 22 22 21 19 15 10 10 8 8 7 7">
+        <li class="sound-card" data-keywords="野兽先辈 野獣先輩 やりますねぇ yarimasune 真夏の夜の淫夢 淫梦 INM" data-wave="7 17 19 24 24 23 20 17 21 23 23 24 24 17 15 13 16 14 19 21 22 22 22 21 19 15 10 10 8 8 7 7">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>野獣「やりますねえ」</h3>
@@ -367,13 +371,13 @@
           </div>
           <audio aria-label="试听：野獣「やりますねえ」" controls preload="none" src="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%81%AD%E3%81%88%E3%80%8D.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="homo">HOMO</span></div>
             <a class="download-link" href="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99%E3%81%AD%E3%81%88%E3%80%8D.mp3" download="野獣「やりますねえ」.mp3" aria-label="下载：野獣「やりますねえ」">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="9 23 22 23 24 23 20 18 12 10 8 7 6 6 6 6 9 14 14 17 22 23 22 23 21 17 12 10 8 6 6 6">
+        <li class="sound-card" data-keywords="野兽先辈 野獣先輩 真夏の夜の淫夢 淫梦 INM" data-wave="9 23 22 23 24 23 20 18 12 10 8 7 6 6 6 6 9 14 14 17 22 23 22 23 21 17 12 10 8 6 6 6">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>野獣「オォン！アォン！」</h3>
@@ -382,13 +386,13 @@
           </div>
           <audio aria-label="试听：野獣「オォン！アォン！」" controls preload="none" src="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%AA%E3%82%A9%E3%83%B3%EF%BC%81%E3%82%A2%E3%82%A9%E3%83%B3%EF%BC%81%E3%80%8D.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="homo">HOMO</span></div>
             <a class="download-link" href="./audio/%E9%87%8E%E7%8D%A3%E3%80%8C%E3%82%AA%E3%82%A9%E3%83%B3%EF%BC%81%E3%82%A2%E3%82%A9%E3%83%B3%EF%BC%81%E3%80%8D.mp3" download="野獣「オォン！アォン！」.mp3" aria-label="下载：野獣「オォン！アォン！」">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
           </div>
         </li>
-        <li class="sound-card" data-category="voice" data-wave="10 9 11 8 9 9 9 9 8 9 10 16 17 17 20 22 21 23 23 24 21 22 23 19 15 17 18 14 13 11 11 11">
+        <li class="sound-card" data-keywords="野兽先辈 野獣先輩 24岁 二十四岁 真夏の夜の淫夢 淫梦 INM" data-wave="10 9 11 8 9 9 9 9 8 9 10 16 17 17 20 22 21 23 23 24 21 22 23 19 15 17 18 14 13 11 11 11">
           <div class="sound-heading">
             <div class="sound-info">
               <h3>（えっと）24歳です</h3>
@@ -397,7 +401,7 @@
           </div>
           <audio aria-label="试听：（えっと）24歳です" controls preload="none" src="./audio/%EF%BC%88%E3%81%88%E3%81%A3%E3%81%A8%EF%BC%8924%E6%AD%B3%E3%81%A7%E3%81%99.mp3"></audio>
           <div class="sound-footer">
-            <span class="category">人声与梗</span>
+            <div class="categories"><span class="category" data-category="homo">HOMO</span></div>
             <a class="download-link" href="./audio/%EF%BC%88%E3%81%88%E3%81%A3%E3%81%A8%EF%BC%8924%E6%AD%B3%E3%81%A7%E3%81%99.mp3" download="（えっと）24歳です.mp3" aria-label="下载：（えっと）24歳です">
               <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg> 下载
             </a>
