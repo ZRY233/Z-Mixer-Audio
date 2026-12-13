@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "name": "Windows XP 关机",
+      "file": "Windows XP Shutdown.wav",
+      "category": "系统提示音",
+      "duration": 3.204,
+      "size": 282608,
+      "sha256": "3d937337075a647950f6aa557bca23dea6e17cf6d14814ca7dbc55b827678a0b"
+    },
+    {
+      "name": "Windows XP 开机",
+      "file": "Windows XP Startup.wav",
+      "category": "系统提示音",
+      "duration": 4.814,
+      "size": 424644,
+      "sha256": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5"
+    },
+    {
+      "name": "乌萨奇·乌拉",
+      "file": "乌萨奇·乌拉.mp3",
+      "category": "吉伊卡哇",
+      "duration": 0.811,
+      "size": 18285,
+      "sha256": "edc2841123eb18b44ffa79a9c9a4b0df1efbb52f5bea35b43f139e04ff9449bf"
+    },
+    {
+      "name": "乌萨奇·呀哈",
+      "file": "乌萨奇·呀哈.mp3",
+      "category": "吉伊卡哇",
+      "duration": 3.336,
+      "size": 53376,
+      "sha256": "24c90a762dac639c710e50498ce75faf20fac18d9ffd2a9eaebc2cbef332ef95"
+    },
+    {
+      "name": "吉伊·不要",
+      "file": "吉伊·不要.mp3",
+      "category": "吉伊卡哇",
+      "duration": 2.337,
+      "size": 57698,
+      "sha256": "2847aa53afb234a56d0a34a9312ceae11c59b2f9e62e93ace31a6fab06e59399"
+    },
+    {
+      "name": "小八·喂",
+      "file": "小八·喂.mp3",
+      "category": "吉伊卡哇",
+      "duration": 1.881,
+      "size": 46530,
+      "sha256": "a01cd6b367ab1d11083d2108fb6ae02823a154c7fe7b79b9e93916c7df757098"
+    },
+    {
+      "name": "飞鼠·怪叫",
+      "file": "飞鼠·怪叫.mp3",
+      "category": "吉伊卡哇",
+      "duration": 3.619,
+      "size": 87909,
+      "sha256": "ee8c436f054527422c7fd56a3e81f68cc27d768f25235dc985c390f1a22396ca"
+    },
+    {
+      "name": "啊啊啊！",
+      "file": "aaaaaaah.mp3",
+      "category": "人声与梗",
+      "duration": 1.562,
+      "size": 29869,
+      "sha256": "62644fce044a7a20bbc136b5b59202b6944d2ddc972ee349de365409d1b8f7ad"
+    },
+    {
+      "name": "Apple Pay",
+      "file": "applepay.mp3",
+      "category": "系统提示音",
+      "duration": 1.411,
+      "size": 23240,
+      "sha256": "44425ec60c9694f7882f3d75ca166463c7ee4619284d32bfc878936878f90bdb"
+    },
+    {
+      "name": "宝宝笑声",
+      "file": "baby-laughing-meme.mp3",
+      "category": "人声与梗",
+      "duration": 6.594,
+      "size": 106507,
+      "sha256": "1a8862951f78fa5745a126254770c133e8a5b8b33745f1b5f898d78508e095ba"
+    },
+    {
+      "name": "boss in this gym",
+      "file": "boss-in-this-gym.mp3",
+      "category": "人声与梗",
+      "duration": 1.672,
+      "size": 27483,
+      "sha256": "af662e7427d3a2001c83ced0a06e3ba72e5b9ee444c7c4c92da5354059d3210d"
+    },
+    {
+      "name": "come on",
+      "file": "come-on.mp3",
+      "category": "人声与梗",
+      "duration": 5.462,
+      "size": 92733,
+      "sha256": "d2975a7a7bfea380ac892778f8ffc3cf235025682e54d089229c9eb1d57bdcea"
+    },
+    {
+      "name": "deep dark fantasies",
+      "file": "deep-dark-fantasies.mp3",
+      "category": "人声与梗",
+      "duration": 2.487,
+      "size": 40829,
+      "sha256": "5930518f58544eb6ecb97c32380a2c4d6a8755e66e49414a3a6a9615837b6d77"
+    },
+    {
+      "name": "iiyokoiyo",
+      "file": "iiyokoiyo.mp3",
+      "category": "人声与梗",
+      "duration": 2.408,
+      "size": 39842,
+      "sha256": "770b82f57eec74cfdb3c285b6579e8e1d2f3d3e351bb49cda58a8e800c954cd9"
+    },
+    {
+      "name": "小朋友欢呼",
+      "file": "kids-saying-yay-sound-effect_3.mp3",
+      "category": "人声与梗",
+      "duration": 8.15,
+      "size": 131074,
+      "sha256": "3029aafb117205e93b3a59b57a167b79ab0e58a062e6dd97170893fb7e97eb0b"
+    },
+    {
+      "name": "like embarrassing me",
+      "file": "like-embarrassing-me.mp3",
+      "category": "人声与梗",
+      "duration": 1.938,
+      "size": 36308,
+      "sha256": "7ca8842fc6310b83e48c2f6ed3a9b648775f3f1758e82ef7c6293bc556ab1d05"
+    },
+    {
+      "name": "oh ho ho ganging up",
+      "file": "oh-ho-ho-ganging-up.mp3",
+      "category": "人声与梗",
+      "duration": 1.571,
+      "size": 30287,
+      "sha256": "aace041e09b2616a59dcefd646215b8c2cc2990f2b54eb6558b1b863c5c667af"
+    },
+    {
+      "name": "野獣「あああああ」",
+      "file": "野獣「あああああ」.mp3",
+      "category": "人声与梗",
+      "duration": 1.161,
+      "size": 9866,
+      "sha256": "476946c28f87a3094ac35668edc1b0eee72179e647fa489e6b9ba0836bbe5501"
+    },
+    {
+      "name": "野獣「やりますねえ」",
+      "file": "野獣「やりますねえ」.mp3",
+      "category": "人声与梗",
+      "duration": 1.115,
+      "size": 9448,
+      "sha256": "eedb29dfef8a4e94452ce5919b55eaf42b43f3280c0a6de284efd2f22a91fcb7"
+    },
+    {
+      "name": "野獣「オォン！アォン！」",
+      "file": "野獣「オォン！アォン！」.mp3",
+      "category": "人声与梗",
+      "duration": 1.939,
+      "size": 16135,
+      "sha256": "b2ba30aa686acd3ecedfc46bc64943ef3a4f3ddfd1b89792a90a0aa561c5705d"
+    },
+    {
+      "name": "（えっと）24歳です",
+      "file": "（えっと）24歳です.mp3",
+      "category": "人声与梗",
+      "duration": 1.52,
+      "size": 12859,
+      "sha256": "1ae805cc7f2614cc0f2de35d438b86ac8fc678594614d160b2373e7c7e55f67b"
+    }
+  ]
+}

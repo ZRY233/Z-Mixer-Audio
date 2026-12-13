@@ -1,0 +1,23 @@
+[
+  {"file": "Windows XP Shutdown.wav", "name": "Windows XP 关机", "category": "system"},
+  {"file": "Windows XP Startup.wav", "name": "Windows XP 开机", "category": "system"},
+  {"file": "乌萨奇·乌拉.mp3", "name": "乌萨奇·乌拉", "category": "chiikawa"},
+  {"file": "乌萨奇·呀哈.mp3", "name": "乌萨奇·呀哈", "category": "chiikawa"},
+  {"file": "吉伊·不要.mp3", "name": "吉伊·不要", "category": "chiikawa"},
+  {"file": "小八·喂.mp3", "name": "小八·喂", "category": "chiikawa"},
+  {"file": "飞鼠·怪叫.mp3", "name": "飞鼠·怪叫", "category": "chiikawa"},
+  {"file": "aaaaaaah.mp3", "name": "啊啊啊！", "category": "voice"},
+  {"file": "applepay.mp3", "name": "Apple Pay", "category": "system"},
+  {"file": "baby-laughing-meme.mp3", "name": "宝宝笑声", "category": "voice"},
+  {"file": "boss-in-this-gym.mp3", "name": "boss in this gym", "category": "voice"},
+  {"file": "come-on.mp3", "name": "come on", "category": "voice"},
+  {"file": "deep-dark-fantasies.mp3", "name": "deep dark fantasies", "category": "voice"},
+  {"file": "iiyokoiyo.mp3", "name": "iiyokoiyo", "category": "voice"},
+  {"file": "kids-saying-yay-sound-effect_3.mp3", "name": "小朋友欢呼", "category": "voice"},
+  {"file": "like-embarrassing-me.mp3", "name": "like embarrassing me", "category": "voice"},
+  {"file": "oh-ho-ho-ganging-up.mp3", "name": "oh ho ho ganging up", "category": "voice"},
+  {"file": "野獣「あああああ」.mp3", "name": "野獣「あああああ」", "category": "voice"},
+  {"file": "野獣「やりますねえ」.mp3", "name": "野獣「やりますねえ」", "category": "voice"},
+  {"file": "野獣「オォン！アォン！」.mp3", "name": "野獣「オォン！アォン！」", "category": "voice"},
+  {"file": "（えっと）24歳です.mp3", "name": "（えっと）24歳です", "category": "voice"}
+]
